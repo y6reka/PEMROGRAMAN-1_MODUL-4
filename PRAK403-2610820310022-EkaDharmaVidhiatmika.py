@@ -1,20 +1,20 @@
-n = int(input())
+a, b = map(int, input().split())
 
-for i in range(1, n + 1, 2):
-    if i == 1:
-        print(i, end="")
-    else:
-        print(f" {i}", end="")
-print()
-
-if n % 2 == 0:
-    mulai = n
+if a <= b:
+    x, y = a, b
+    while x <= b:
+        if x == b:
+            print(f"{x} {y}")
+        else:
+            print(f"{x} {y} - ", end="")
+        x += 1
+        y -= 1
 else:
-    mulai = n - 1
-
-for i in range(mulai, 1, -2):
-    if i == mulai:
-        print(i, end="")
-    else:
-        print(f" {i}", end="")
-print()
+    x, y = a, b
+    while x >= b:
+        if x == b:
+            print(f"{x} {y}")
+        else:
+            print(f"{x} {y} - ", end="")
+        x -= 1
+        y += 1
