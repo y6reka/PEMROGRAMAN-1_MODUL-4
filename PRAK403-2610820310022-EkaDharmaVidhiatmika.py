@@ -1,17 +1,20 @@
-a, b = map(int, input().split())
+n = int(input())
 
-i, j = a, b
-output = []
+for i in range(1, n + 1, 2):
+    if i == 1:
+        print(i, end="")
+    else:
+        print(f" {i}", end="")
+print()
 
-if a < b:
-    while i <= b and j >= a:
-        output.append(f"{i} {j}")
-        i += 1
-        j -= 1
+if n % 2 == 0:
+    mulai = n
 else:
-    while i >= b and j <= a:
-        output.append(f"{i} {j}")
-        i -= 1
-        j += 1
+    mulai = n - 1
 
-print("-".join(output))
+for i in range(mulai, 1, -2):
+    if i == mulai:
+        print(i, end="")
+    else:
+        print(f" {i}", end="")
+print()
