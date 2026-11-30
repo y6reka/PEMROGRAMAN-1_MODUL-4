@@ -1,32 +1,32 @@
 #include <stdio.h>
 
 int main() {
-    int n, mulai;
-    scanf("%d", &n);
+    int a, b;
+    scanf("%d %d", &a, &b);
 
-    for (int i = 1; i <= n; i += 2) {
-        if (i == 1) {
-            printf("%d", i);
-        } else {
-            printf(" %d", i);
+    if (a <= b) {
+        int x = a, y = b;
+        while (x <= b) {
+            if (x == b) {
+                printf("%d %d\n", x, y);
+            } else {
+                printf("%d %d - ", x, y);
+            }
+            x++;
+            y--;
         }
-    }
-    printf("\n");
-
-    if (n % 2 == 0) {
-        mulai = n;
     } else {
-        mulai = n - 1;
-    }
-
-    for (int i = mulai; i >= 2; i -= 2) {
-        if (i == mulai) {
-            printf("%d", i);
-        } else {
-            printf(" %d", i);
+        int x = a, y = b;
+        while (x >= b) {
+            if (x == b) {
+                printf("%d %d\n", x, y);
+            } else {
+                printf("%d %d - ", x, y);
+            }
+            x--;
+            y++;
         }
     }
-    printf("\n");
 
     return 0;
 }
